@@ -5,5 +5,21 @@
     list-style: none;
     text-decoration: none;
     background-color: rgb(255, 181, 181);
+    font-family: Verdana, Arial, sans-serif;
+    box-sizing: border-box;
 }
+
+.main-heading{
+    width: 445px;
+    border: 5px solid red;
+    margin: 60px auto;
+    padding: 100px 100px;
+}
+
+.main-heading h1, .main-heading{
+    background-color: rgb(121, 24, 24);
+    color: white;
+}
+
+
 
