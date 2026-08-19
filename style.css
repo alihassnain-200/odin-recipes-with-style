@@ -10,16 +10,18 @@
 }
 
 .main-heading{
+    height: auto;
     width: 445px;
-    border: 5px solid red;
-    margin: 60px auto;
+   /* border: 5px solid #762424; */
+    border-radius: 40px;
     padding: 100px 100px;
+    margin: 60px auto;
+    background-color: rgb(183, 47, 47);
+    color: #780f0f;
+    /* text-shadow: 2px 2px 2px #240303; */
+    /* box-shadow: 2px 2px 2px #240303;  */
 }
 
-.main-heading h1, .main-heading{
-    background-color: rgb(121, 24, 24);
-    color: white;
-}
 
 
 
