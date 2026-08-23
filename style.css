@@ -27,6 +27,7 @@
 .main-list{
     width: 300px;
     margin: 10px auto;
+    text-align: center;
 }
 
 .main-list a{
@@ -43,8 +44,8 @@
 .main-list a:hover{
     border: 10px double #ffb5b5;
     border-radius: 2px 2px 2px 20px;
-    transition: border 0.2s ease-in 0.1ms;
-    transition: border-radius 0.2s ease-in-out 0.1ms;
+    transition: border 0.2s ease-in-out 0.1ms,
+            border-radius 0.2s ease-in-out 0.1ms;
 }
 
 
