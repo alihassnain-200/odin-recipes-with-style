@@ -1,57 +1,147 @@
 /* CSS reset */
-*{
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    text-decoration: none;
-    background-color: #ffb5b5;
-    font-family: Verdana, Arial, sans-serif;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+  background-color: #ffb5b5;
+  font-family: Verdana, Arial, sans-serif;
+  box-sizing: border-box;
 }
 
 /* home-page/index.html */
+.main-heading {
+  height: 200px;
+  width: 465px;
+  text-align: center;
+  border: 15px double #ffb5b5;
+  border-radius: 40px;
+  padding: 65px 0px;
+  margin: 65px auto;
+  margin-bottom: 30px;
+  background-color: #b72f2f;
+  font-size: 40px;
+  color: #ffffff;
+  text-shadow: 3px 3px 0px #ff6262;
+}
 
-.main-heading{
-    height: 200px;
-    width: 465px;
-    text-align: center;
-    border: 15px double #ffb5b5;
-    border-radius: 40px;
-    padding: 65px 65px;    
-    margin: 65px auto;
+.main-list {
+  width: 300px;
+  margin: 10px auto;
+  text-align: center;
+}
+
+.main-list a {
+  color: white;
+  background: #b72f2f;
+  display: inline-block;
+  border: 10px double #ffb5b5;
+  border-radius: 2px 2px 2px 2px;
+  width: 300px;
+  padding: 10px 20px;
+}
+
+.main-list a:hover {
+  border: 10px double #ffb5b5;
+  border-radius: 2px 2px 2px 20px;
+  transition:
+    border 0.2s ease-in-out 0.1ms,
+    border-radius 0.2s ease-in-out 0.1ms;
+}
+
+/* all-recipe-pages */
+nav {
+  height: auto;
+  /* width: 300px; */
+  padding: 50px 115px;
+}
+
+nav a {
+  color: #b72f2f;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.title-recipe {
+  /* display: inline-block; */
+  width: 465px;
+  border: 15px double #ffb5b5;
+  border-radius: 40px;
+  padding: 40px 50px;
+  margin: 0 50px;
+  font-size: 30px;
+  text-align: left;
+  line-height: 50px;
+  background-color: #b72f2f;
+  color: #ffffff;
+  text-shadow: 3px 3px 0px #ff6262;
+}
+
+img {
+  display: block;
+  margin: -205px auto;
+  border: 15px double #b72f2f;
+  border-radius: 40px;
+  position: fixed;
+  left: 600px;
+}
+
+.decs-ing-steps {
+  width: 550px;
+  padding-top: 30px;
+  padding-left: 50px;
+}
+
+.decs-ing-steps ul li {
+  list-style-type: disc;
+}
+
+.decs-ing-steps ul li::marker {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.decs-ing-steps ol li {
+  list-style-type: decimal;
+}
+
+.decs-ing-steps ol li::marker {
+  font-weight: bold;
+}
+
+.recipe-desc{
     margin-bottom: 30px;
-    background-color: #b72f2f;
-    font-size: 40px;
-    color: #ffffff;
-    text-shadow: 3px 3px 0px #ff6262;
 }
 
-.main-list{
-    width: 300px;
-    margin: 10px auto;
-    text-align: center;
+.title-ing{
+    margin: 10px 0;
 }
 
-.main-list a{
-    color:white;
-    background: #b72f2f;
-    display: inline-block;
-    border: 10px double #ffb5b5;
-    border-radius: 2px 2px 2px 2px;
-    width: 300px;
-    padding: 10px 20px;
+.recipe-li-con{
+    margin-bottom: 40px;
 }
 
-.main-list a:hover{
-    border: 10px double #ffb5b5;
-    border-radius: 2px 2px 2px 20px;
-    transition: border 0.2s ease-in-out 0.1ms,
-            border-radius 0.2s ease-in-out 0.1ms;
+.recipe-li-con li{
+    margin: 10px 0;
 }
 
-/* recipe-pages */
+.title-steps{
+    margin: 10px 0;
+}
 
+.steps-li-con li{
+ margin: 10px 0;
+}
 
+/* pumpkin-spice-coffee-cake page */
+.filling-li-con{
+    margin-bottom: 40px;
+}
 
-
-
+.filling-li-con li{
+ margin: 10px 0;
+}
