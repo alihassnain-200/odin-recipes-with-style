@@ -82,6 +82,7 @@ nav a:hover {
 }
 
 img {
+  height: 300;
   width: auto;
   display: block;
   margin: -205px auto;
